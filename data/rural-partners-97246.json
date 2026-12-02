@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "7496e7ed2779ddfe8fa76a5686cef3387a32f559850faa9d599c769c903f7199",
-  "version": 16,
+  "version": 17,
   "columns": [
     {
       "id": "todo",
@@ -21,25 +21,6 @@
       "id": "retest",
       "title": "Re-Test",
       "items": [
-        {
-          "id": 1794513127289,
-          "description": "Do not display city in the job search page or job details page when the position is for a Physician category.",
-          "type": "Change Request",
-          "device": "All",
-          "feedback": [
-            {
-              "text": "Updated — Physician jobs no longer show the city on the job search results or the job details page (e.g. \"OK, United States\" instead of \"Alva, OK, United States\"). Advanced Practice Provider jobs still show the city.",
-              "author": "cws-dev",
-              "createdAt": "2026-11-13T08:28:05.463Z"
-            }
-          ],
-          "section": "Job Search page & job Details page.",
-          "owner": "CWS Dev",
-          "createdAt": "2026-11-12T19:52:07.289Z",
-          "updatedAt": "2026-11-12T19:52:07.289Z",
-          "locked": true,
-          "images": []
-        },
         {
           "id": 1795128940146,
           "description": "Please add Linkedin and instagram to footer",
@@ -112,6 +93,25 @@
           "owner": "CWS Dev",
           "createdAt": "2026-11-12T19:44:37.948Z",
           "updatedAt": "2026-11-12T19:44:37.948Z",
+          "locked": true,
+          "images": []
+        },
+        {
+          "id": 1794513127289,
+          "description": "Do not display city in the job search page or job details page when the position is for a Physician category.",
+          "type": "Change Request",
+          "device": "All",
+          "feedback": [
+            {
+              "text": "Updated — Physician jobs no longer show the city on the job search results or the job details page (e.g. \"OK, United States\" instead of \"Alva, OK, United States\"). Advanced Practice Provider jobs still show the city.",
+              "author": "cws-dev",
+              "createdAt": "2026-11-13T08:28:05.463Z"
+            }
+          ],
+          "section": "Job Search page & job Details page.",
+          "owner": "CWS Dev",
+          "createdAt": "2026-11-12T19:52:07.289Z",
+          "updatedAt": "2026-11-12T19:52:07.289Z",
           "locked": true,
           "images": []
         }
