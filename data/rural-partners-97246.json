@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "7496e7ed2779ddfe8fa76a5686cef3387a32f559850faa9d599c769c903f7199",
-  "version": 15,
+  "version": 16,
   "columns": [
     {
       "id": "todo",
@@ -21,25 +21,6 @@
       "id": "retest",
       "title": "Re-Test",
       "items": [
-        {
-          "id": 1794512677948,
-          "description": "Anywhere that inReach is written in the career site, please italicize the in part of inReach.",
-          "type": "Change Request",
-          "device": "All",
-          "feedback": [
-            {
-              "text": "Updated — the \"in\" in inReach is now italic everywhere it appears as text on the career site: the job alert button, the \"Become an inReach Surgeon\" banner, the footer copyright, and both thank-you pages. The logo already shows it as part of the image.",
-              "author": "cws-dev",
-              "createdAt": "2026-11-13T08:27:50.707Z"
-            }
-          ],
-          "section": "Set up job alerts button, Talent Network, copyright.",
-          "owner": "CWS Dev",
-          "createdAt": "2026-11-12T19:44:37.948Z",
-          "updatedAt": "2026-11-12T19:44:37.948Z",
-          "locked": true,
-          "images": []
-        },
         {
           "id": 1794513127289,
           "description": "Do not display city in the job search page or job details page when the position is for a Physician category.",
@@ -114,7 +95,27 @@
     {
       "id": "done",
       "title": "Done",
-      "items": []
+      "items": [
+        {
+          "id": 1794512677948,
+          "description": "Anywhere that inReach is written in the career site, please italicize the in part of inReach.",
+          "type": "Change Request",
+          "device": "All",
+          "feedback": [
+            {
+              "text": "Updated — the \"in\" in inReach is now italic everywhere it appears as text on the career site: the job alert button, the \"Become an inReach Surgeon\" banner, the footer copyright, and both thank-you pages. The logo already shows it as part of the image.",
+              "author": "cws-dev",
+              "createdAt": "2026-11-13T08:27:50.707Z"
+            }
+          ],
+          "section": "Set up job alerts button, Talent Network, copyright.",
+          "owner": "CWS Dev",
+          "createdAt": "2026-11-12T19:44:37.948Z",
+          "updatedAt": "2026-11-12T19:44:37.948Z",
+          "locked": true,
+          "images": []
+        }
+      ]
     },
     {
       "id": "cancelled",
