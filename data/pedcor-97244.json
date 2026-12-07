@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "c7de8b897f823cf53f76730530160f9eea39f0df0019f455e6a51999d7a6c032",
-  "version": 24,
+  "version": 25,
   "columns": [
     {
       "id": "todo",
@@ -95,12 +95,20 @@
           "id": 1795191707971,
           "description": "Description: Wait another 30 minutes (1 hour total after submitting), then check the CRM. Expected: The application appears in the CRM and the candidate has the Job Stage of Applied. Actual: It asks us to verify our email address but neither of us received an email and we checked spam folders and our quarantined emails.",
           "device": "All",
-          "feedback": [],
+          "feedback": [
+            {
+              "text": "tm 12/7 - Apologies, can you please explain at what stage youa re being asked to verify your email address?  Could you provide a screenshot?  Thanks!",
+              "author": "pm",
+              "createdAt": "2026-12-07T18:07:01.275Z"
+            }
+          ],
           "section": "Section / Page: Application Process - Wait another 30 minutes (1 hour total after submitting), then check the CRM.",
           "createdAt": "2026-11-20T16:21:47.971Z",
           "updatedAt": "2026-11-20T16:21:47.971Z",
           "locked": false,
-          "images": []
+          "images": [],
+          "owner": "PM",
+          "type": "Change Request"
         },
         {
           "id": 1795191782644,
