@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "c7de8b897f823cf53f76730530160f9eea39f0df0019f455e6a51999d7a6c032",
-  "version": 28,
+  "version": 29,
   "columns": [
     {
       "id": "todo",
@@ -113,7 +113,9 @@
           "createdAt": "2026-11-20T17:24:10.698Z",
           "updatedAt": "2026-11-20T17:24:10.698Z",
           "locked": false,
-          "images": []
+          "images": [],
+          "owner": "CWS Dev",
+          "type": "Change Request"
         }
       ]
     },
