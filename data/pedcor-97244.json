@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "c7de8b897f823cf53f76730530160f9eea39f0df0019f455e6a51999d7a6c032",
-  "version": 21,
+  "version": 22,
   "columns": [
     {
       "id": "todo",
@@ -51,17 +51,6 @@
           "images": [],
           "owner": "CWS Dev",
           "type": "Change Request"
-        },
-        {
-          "id": 1795191304596,
-          "description": "Description: Use pagination, load more, or sort. Expected: The next set of jobs loads and the sort order is correct. Actual: There is no \"\"Load More\"\" and we still have some jobs missing.\nFeedback / Notes: [Name, date]",
-          "device": "All",
-          "feedback": [],
-          "section": "Section / Page: Job Search - Use pagination, load more, or sort.",
-          "createdAt": "2026-11-20T16:15:04.596Z",
-          "updatedAt": "2026-11-20T16:15:04.596Z",
-          "locked": false,
-          "images": []
         },
         {
           "id": 1795191519337,
@@ -172,6 +161,25 @@
           "section": "Section / Page: Job Listings and Visibility - Check the total job count.",
           "createdAt": "2026-11-20T16:16:24.300Z",
           "updatedAt": "2026-11-20T16:16:24.300Z",
+          "locked": true,
+          "images": [],
+          "owner": "Customer",
+          "type": "Change Request"
+        },
+        {
+          "id": 1795191304596,
+          "description": "Description: Use pagination, load more, or sort. Expected: The next set of jobs loads and the sort order is correct. Actual: There is no \"\"Load More\"\" and we still have some jobs missing.\nFeedback / Notes: [Name, date]",
+          "device": "All",
+          "feedback": [
+            {
+              "text": "tm 12/7 - please add more active/external jobs to see the pagination at work.",
+              "author": "pm",
+              "createdAt": "2026-12-07T18:04:31.973Z"
+            }
+          ],
+          "section": "Section / Page: Job Search - Use pagination, load more, or sort.",
+          "createdAt": "2026-11-20T16:15:04.596Z",
+          "updatedAt": "2026-11-20T16:15:04.596Z",
           "locked": true,
           "images": [],
           "owner": "Customer",
