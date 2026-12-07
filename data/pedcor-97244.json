@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "c7de8b897f823cf53f76730530160f9eea39f0df0019f455e6a51999d7a6c032",
-  "version": 32,
+  "version": 33,
   "columns": [
     {
       "id": "todo",
@@ -79,19 +79,6 @@
           "type": "Change Request"
         },
         {
-          "id": 1795191859079,
-          "description": "Description: Log out. Expected: Logout works. Actual: Unable to test because we were unable to login to the Candidate Portal.  We were able to log into the Career Site.",
-          "device": "All",
-          "feedback": [],
-          "section": "Section / Page: Accounts and Alerts - Log out.",
-          "createdAt": "2026-11-20T16:24:19.079Z",
-          "updatedAt": "2026-11-20T16:24:19.079Z",
-          "locked": false,
-          "images": [],
-          "owner": "PM",
-          "type": "Change Request"
-        },
-        {
           "id": 1795195450698,
           "description": "Is there a way to have a filter preset that when a person clicks on one of the company logos at the top that only those company positions appear?",
           "device": "All",
@@ -158,6 +145,25 @@
           "section": "Section / Page: Accounts and Alerts - Log in.",
           "createdAt": "2026-11-20T16:23:02.644Z",
           "updatedAt": "2026-11-20T16:23:02.644Z",
+          "locked": true,
+          "images": [],
+          "owner": "PM",
+          "type": "Change Request"
+        },
+        {
+          "id": 1795191859079,
+          "description": "Description: Log out. Expected: Logout works. Actual: Unable to test because we were unable to login to the Candidate Portal.  We were able to log into the Career Site.",
+          "device": "All",
+          "feedback": [
+            {
+              "text": "12/7: After applying, joining the talent network or signing up for job alerts, then try to access the candidate portal.  It should work now.  Thank you.",
+              "author": "pm",
+              "createdAt": "2026-12-07T19:12:22.965Z"
+            }
+          ],
+          "section": "Section / Page: Accounts and Alerts - Log out.",
+          "createdAt": "2026-11-20T16:24:19.079Z",
+          "updatedAt": "2026-11-20T16:24:19.079Z",
           "locked": true,
           "images": [],
           "owner": "PM",
