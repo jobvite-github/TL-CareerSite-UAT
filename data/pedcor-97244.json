@@ -5,7 +5,7 @@
   "uatFolderUrl": "",
   "contactEmails": "",
   "passwordHash": "c7de8b897f823cf53f76730530160f9eea39f0df0019f455e6a51999d7a6c032",
-  "version": 27,
+  "version": 28,
   "columns": [
     {
       "id": "todo",
@@ -100,7 +100,9 @@
           "createdAt": "2026-11-20T16:24:19.079Z",
           "updatedAt": "2026-11-20T16:24:19.079Z",
           "locked": false,
-          "images": []
+          "images": [],
+          "owner": "PM",
+          "type": "Change Request"
         },
         {
           "id": 1795195450698,
